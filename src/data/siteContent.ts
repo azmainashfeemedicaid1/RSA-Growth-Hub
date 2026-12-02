@@ -1,3 +1,7 @@
+import heroBriefingImg from '../assets/images/hero_executive_briefing_1796212267712.jpg';
+import researchMethodsImg from '../assets/images/research_methodology_editorial_1796212267518.jpg';
+import aboutStudioImg from '../assets/images/about_clarity_studio_1796212268602.jpg';
+
 export type PageId = 'home' | 'services' | 'how-it-works' | 'about' | 'contact';
 
 export interface NavItem {
@@ -21,9 +25,9 @@ export const SITE_CONFIG = {
 };
 
 export const VISUAL_ASSETS = {
-  heroBriefing: '/src/assets/images/hero_executive_briefing_1796212267712.jpg',
-  researchMethods: '/src/assets/images/research_methodology_editorial_1796212267518.jpg',
-  aboutStudio: '/src/assets/images/about_clarity_studio_1796212268602.jpg',
+  heroBriefing: heroBriefingImg,
+  researchMethods: researchMethodsImg,
+  aboutStudio: aboutStudioImg,
 };
 
 export const NAV_ITEMS: NavItem[] = [
