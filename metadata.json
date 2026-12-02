@@ -1,0 +1,6 @@
+{
+  "name": "RSA Growth Hub",
+  "description": "Independent customer experience research, Voice of Customer (VoC), and actionable business intelligence for growing organizations across the US and UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
